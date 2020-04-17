@@ -10,7 +10,9 @@ d: data vector (time), W: 2D geometric kernel (time x surface position), m: geog
 
 ## Rotational Unmixing
 
-RU solves 1D mapping+spectral unmixing D = bar{W} A X
+[Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
+
+D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
