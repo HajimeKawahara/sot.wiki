@@ -6,13 +6,14 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
 
-- [Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
+- [Spectral Unmixing]()
+-- [Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
 
 D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-- [Spin-Orbit Unmixing]() solves SOT+spectral unmixing D = W A X
+-- [Spin-Orbit Unmixing]() solves SOT+spectral unmixing D = W A X
 
 D: data matrix (time x band), W: 2D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
