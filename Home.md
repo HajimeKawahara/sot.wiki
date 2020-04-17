@@ -13,6 +13,6 @@ SOT solves d = W m
 d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
 
 ## Frequency Modulation
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_freq.png" width=250px>
 
-f(phase) = fspin + epsilon(phase) forb
 
