@@ -21,6 +21,12 @@ d: data vector (time), W: 2D geometric kernel (time x surface position), m: geog
 
 # Datasets
 
+## Satellites
 
+- TESS
+- EPOXI 
+- DSCOVR
+
+## Radiative Transfer Simulation
 
 
