@@ -2,9 +2,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 # Methods
 
-)
-
-- [Spin-Orbit Tomography](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) solves d = W m
+- [Spin-Orbit Tomography (Mapping)](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) solves d = W m
 
 d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
 
