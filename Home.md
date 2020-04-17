@@ -1,8 +1,18 @@
 # Spin-Orbit Tomography Portal
 
-## Spin-Orbit Unmixing
+## Spin-Orbit Unmixing (SOU)
 
-[f1]
+SOU solves SOT+spectral unmixing D = W A X
 
+D: data matrix (time x band), W: 2D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m={d = W m}
+## Spin-Orbit Tomography (SOT)
+
+SOT solves d = W m
+
+d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
+
+## Frequency Modulation
+
+f(phase) = fspin + epsilon(phase) forb
+
