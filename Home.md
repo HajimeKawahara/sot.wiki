@@ -1,4 +1,4 @@
-In the near future, direct imaging missions will search for Earth-like planets around nearby stars. One of the problems is how to characterize the planet's surface. A one-dimensional light curve of a direct-imaged planet will be useful to address this question because the orbital motion and spin rotation of a planet convey information about the spherical surface to the time-series of the light curve. This wiki was made for providing information on the methods, codes, literature, and so on, related to the time-series analysis of the reflected light curve of an exo-Earth for further development of this problem. Some of the methods we introduce here are implemented in [sot](https://github.com/HajimeKawahara/sot) package.
+In the near future, direct imaging missions will search for Earth-like planets around nearby stars. One of the problems is how to characterize the planet's surface. A one-dimensional light curve of a direct-imaged planet will be useful to address this question because the orbital motion and spin rotation of a planet convey information about the spherical surface to the time-series of the light curve. This wiki was made for providing information on the methods, codes, literature, and so on, related to the time-series analysis of the reflected light curve of an exo-Earth for further development of this problem. There are many very good packages for the methods we introduce here, written by the researchers in this field. To compile the information on these packages is also the aim of this wiki. Some of the methods are also implemented in [sot](https://github.com/HajimeKawahara/sot) package written in Python 3. 
 
 # Methods
 
@@ -18,6 +18,8 @@ D: data matrix (time x band), W: 2D geometric kernel (time x surface position), 
 
 - [Frequency Modulation]() methods provides information on the spin parameters via the modulation factor of the instanteneous frequency, 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_freq.png" width=250px>
+
+- [Analytic expression and packages for the reflected light curve]() are summarized.
 
 # Datasets
 
