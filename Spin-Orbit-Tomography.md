@@ -12,3 +12,12 @@ The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
+
+# Packages
+
+- [exocartographer](https://github.com/bfarr/exocartographer) Bayesian framework of a 2D mapping and obliquity measurement by [Ben Farr et al](https://arxiv.org/abs/1802.06805).
+- [Spare](https://github.com/2ndmk2/Spare) L1+TSV regularization by [Masataka Aizawa et al.(2020)](https://arxiv.org/abs/2004.03941).
+- [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect) Python suite for analysis of planet reflected light by [Joel Schwartz et al](https://arxiv.org/abs/1511.05152).
+- [starry](https://github.com/rodluger/starry) Tools for mapping planets and stars by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182).
+
+- in [sot](https://github.com/HajimeKawahara/sot) packages, we provide sot/l2map for an analytic solution for L2 and sot/sotorch provides a pytorch version of L2.  
