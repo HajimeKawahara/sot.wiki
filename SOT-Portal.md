@@ -6,6 +6,8 @@ SOU solves SOT+spectral unmixing D = W A X
 
 D: data matrix (time x band), W: 2D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
+The 1D version is called **Rotational Unmixing** by Cowan and Strait (2013). 
+
 ## Spin-Orbit Tomography (SOT)
 
 SOT solves d = W m
