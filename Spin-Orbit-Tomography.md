@@ -2,13 +2,28 @@
 
 ## L2 regularization
 
+The L2 (Tikhonov) regularization minimizes the cost function,
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_L2.png" width=250px>
+
 ## L1+Total Squared Regularization
 
-L1+TSV was tested by [Aizawa, Kawahara, Fan (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python.
+L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term is 
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_tsv1.png" width=250px>
+
+where
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_tsv2.png" width=250px>
+
+if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
+
 
 ## Bayesian framework
 
-The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python.
+The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. The posterior distribution is expressed as
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
