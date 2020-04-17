@@ -2,29 +2,23 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 # Methods
 
-## Spin-Orbit Tomography (SOT)
+)
 
-SOT solves d = W m
+- [Spin-Orbit Tomography](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) solves d = W m
 
 d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
 
-## Rotational Unmixing
-
-[Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
+- [Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
 
 D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-Proposed by Cowan and Strait (2013).
-
-## Spin-Orbit Unmixing (SOU)
-
-SOU solves SOT+spectral unmixing D = W A X
+- [Spin-Orbit Unmixing]() solves SOT+spectral unmixing D = W A X
 
 D: data matrix (time x band), W: 2D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-## Frequency Modulation
+- [Frequency Modulation]() methods provides information on the spin parameters via the modulation factor of the instanteneous frequency, 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_freq.png" width=250px>
 
 # Datasets
