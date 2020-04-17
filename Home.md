@@ -1,4 +1,4 @@
-In the near future, direct imaging missions will search for Earth-like planets around nearby stars. One of the problems is how to characterize the planet's surface. To address this question, we are developing a surface map and components reconstruction method using a one-dimensional light curve of a direct-imaged planet. The orbital motion and spin rotation of a planet convey information about the spherical surface to the time-series of the light curve. This wiki was made to gather information on the methods, codes, literature, and so on, related to the time-series analysis of the reflected light curve of an exo-Earth for further development of this problem.
+In the near future, direct imaging missions will search for Earth-like planets around nearby stars. One of the problems is how to characterize the planet's surface. A one-dimensional light curve of a direct-imaged planet will be useful to address this question because the orbital motion and spin rotation of a planet convey information about the spherical surface to the time-series of the light curve. This wiki was made for providing information on the methods, codes, literature, and so on, related to the time-series analysis of the reflected light curve of an exo-Earth for further development of this problem.
 
 # Methods
 
@@ -21,12 +21,10 @@ D: data matrix (time x band), W: 2D geometric kernel (time x surface position), 
 
 # Datasets
 
-## Satellites
-
 - TESS
 - EPOXI 
 - DSCOVR
 
-## Radiative Transfer Simulation
+
 
 
