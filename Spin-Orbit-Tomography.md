@@ -6,7 +6,7 @@ The cost function consists of the negative log-likelihood term + the regularizat
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_Q.PNG" width=250px>,
 
-where d is the data vector (time-series of the reflection light), W is the goemetric kernel, m is the geography, R(m) is the regularization term.
+where d is the data vector (time-series of the reflection light), W is the geometric kernel, m is the geography (2D albedo distribution etc), R(m) is the regularization term.
 
 ### L2 regularization 
 
