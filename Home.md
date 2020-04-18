@@ -6,6 +6,8 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
 
+- [Spectral Unmixing](https://github.com/HajimeKawahara/sot/wiki/Spectral-Unmixing) estimates spectral components from multicolor light curves.
+
 - [Rotational Unmixing](https://github.com/HajimeKawahara/sot/wiki/Rotational-Unmixing) solves 1D mapping+spectral unmixing.
 
 D = bar{W} A X
