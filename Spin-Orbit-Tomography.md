@@ -6,6 +6,10 @@ The L2 (Tikhonov) regularization minimizes the cost function,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_L2.png" width=250px>
 
+- [Scikit-learn Ridge](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) can optimize the cost function with the L2 regularization (SOT-L2).
+
+- Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is give in [sot/sotorch](https://github.com/HajimeKawahara/sot/tree/master/sotorch/ipynb).
+
 ## L1+Total Squared Regularization
 
 L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term is 
