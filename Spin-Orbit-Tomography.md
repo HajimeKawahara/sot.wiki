@@ -2,15 +2,15 @@
 
 ## Minimization of the Cost Function
 
-The cost function consists of the negative log-likelihood term + the regularization term as
+The cost function consists of the negative log-likelihood term + the regularization term,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_Q.PNG" width=250px>,
 
-where R(m) is the regularization term.
+where d is the data vector (time-series of the reflection light), W is the goemetric kernel, m is the geography, R(m) is the regularization term.
 
 ### L2 regularization 
 
-The L2 (Tikhonov) regularization is expressed as 
+The R(m) term for the L2 (Tikhonov) regularization is given by
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2.PNG" width=150px>
 
@@ -24,9 +24,9 @@ where lambda is the regularization parameter.
 
 - Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is give in [sot/sotorch](https://github.com/HajimeKawahara/sot/tree/master/sotorch/ipynb).
 
-### L1+Total Squared Regularization
+### L1+Total Squared Variation (L1+TSV)
 
-L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term is 
+L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term of L1+TSV is 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_tsv1.png" width=250px>
 
@@ -39,9 +39,13 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 ## Bayesian framework
 
-The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. The posterior distribution is expressed as
+The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. 
+
+The posterior distribution is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
+
+where g is the axial tilt parameters,  and theta_GP is the hyperparameters of the Guassian process.
 
 ## Time-varying mapping
 
