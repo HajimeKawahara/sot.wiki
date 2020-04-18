@@ -20,6 +20,7 @@ where lambda is the regularization parameter.
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2ana.PNG" width=250px>.
 
+where W = U Lambda V^T is the Singular Value Decomposition of W.
 - [Scikit-learn Ridge](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) can optimize the cost function with the L2 regularization (SOT-L2).
 
 - Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is give in [sot/sotorch](https://github.com/HajimeKawahara/sot/tree/master/sotorch/ipynb).
