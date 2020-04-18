@@ -14,12 +14,12 @@ D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-- [Spin-Orbit Unmixing]() solves SOT+spectral unmixing D = W A X
+- [Spin-Orbit Unmixing](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Unmixing) solves SOT+spectral unmixing D = W A X
 
 D: data matrix (time x band), W: 2D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-- [Frequency Modulation]() methods provides information on the spin parameters via the modulation factor of the instanteneous frequency, 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_freq.png" width=250px>
+- [Frequency Modulation](https://github.com/HajimeKawahara/sot/wiki/Frequency-Modulation) method provides information on the spin parameters via the modulation factor of the instantaneous frequency.
+
 
 - [Analytic expression and packages for the reflected light curve]() are summarized.
 
