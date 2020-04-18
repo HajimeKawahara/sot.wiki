@@ -1,16 +1,30 @@
 # Spin-Orbit Tomography
 
-## L2 regularization
+## Minimization of the Cost Function
 
-The L2 (Tikhonov) regularization minimizes the cost function,
+The cost function consists of the negative log-likelihood term + the regularization term as
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_L2.png" width=250px>
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_Q.PNG" width=250px>,
+
+where R(m) is the regularization term.
+
+### L2 regularization 
+
+The L2 (Tikhonov) regularization is expressed as 
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2.PNG" width=150px>
+
+where lambda is the regularization parameter.
+
+- The analytic solution is given by
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2ana.PNG" width=250px>.
 
 - [Scikit-learn Ridge](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) can optimize the cost function with the L2 regularization (SOT-L2).
 
 - Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is give in [sot/sotorch](https://github.com/HajimeKawahara/sot/tree/master/sotorch/ipynb).
 
-## L1+Total Squared Regularization
+### L1+Total Squared Regularization
 
 L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term is 
 
