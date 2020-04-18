@@ -25,6 +25,10 @@ The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
 
+## Time-varying mapping
+
+A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. 
+
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
 
