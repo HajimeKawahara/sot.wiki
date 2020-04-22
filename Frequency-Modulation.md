@@ -14,7 +14,9 @@ _Explanation based on Section 2 in [Kawahara 2016](https://arxiv.org/abs/1603.02
 
 ## Modulation factor
 
-We define the modulation factor as a function of the orbital phase (Theta). The modulation factor depends on the obliquity.  
+We define the modulation factor as a function of the orbital phase (Theta). 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_freq.png" width=250px>
+
+The modulation factor depends on the obliquity. The maximum weighted longitude approximation assumes that variability can be mainly attributed to the surface at the maximum weighted longitude. The explicit form of the modulation factor can be computed by the phase shift of the maximum weighted longitude. in [sot](https://github.com/HajimeKawahara) package, [fm/rottheory.py](https://github.com/HajimeKawahara/sot/tree/master/fm) provides this factor.  
 
