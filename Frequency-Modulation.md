@@ -22,4 +22,4 @@ The modulation factor depends on the obliquity. The maximum weighted longitude a
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott.png" Titie="Fig 2 in Kawahara 2016" Width=220px><img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott2.png" Titie="Fig 2 in Kawahara 2016" Width=220px><img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott3.png" Titie="Fig 2 in Kawahara 2016" Width=220px>
 
-THe modulation factor on the maximum weighted longitude approximation, computed by rottheory.py.
+The modulation factor on the maximum weighted longitude approximation, computed by rottheory.py.
