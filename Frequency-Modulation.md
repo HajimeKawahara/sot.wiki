@@ -20,3 +20,6 @@ We define the modulation factor as a function of the orbital phase (Theta).
 
 The modulation factor depends on the obliquity. The maximum weighted longitude approximation assumes that variability can be mainly attributed to the surface at the maximum weighted longitude. The explicit form of the modulation factor can be computed by the phase shift of the maximum weighted longitude. in [sot](https://github.com/HajimeKawahara) package, [fm/rottheory.py](https://github.com/HajimeKawahara/sot/tree/master/fm) provides this factor.  
 
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott.png" Titie="Fig 2 in Kawahara 2016" Width=270px><img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott2.png" Titie="Fig 2 in Kawahara 2016" Width=270px><img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/rott3.png" Titie="Fig 2 in Kawahara 2016" Width=270px>
+
+THe modulation factor on the maximum weighted longitude approximation, computed by rottheory.py.
