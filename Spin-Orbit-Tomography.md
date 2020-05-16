@@ -1,6 +1,6 @@
 # Spin-Orbit Tomography
 
-## Minimization of the Cost Function
+## Point Estimate (Minimization of the Cost Function)
 
 The cost function consists of the negative log-likelihood term + the regularization term,
 
@@ -46,7 +46,8 @@ The posterior distribution is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
 
-where g is the axial tilt parameters,  and theta_GP is the hyperparameters of the Guassian process.
+where g is the axial tilt parameters,  and theta_GP is the hyperparameters of the Gaussian process.
+They introduced the covariance of the model prior, which forces the smoothness of the map.
 
 ## Time-varying mapping
 
