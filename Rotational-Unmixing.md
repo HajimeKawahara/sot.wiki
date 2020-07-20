@@ -1,4 +1,4 @@
-# With Spectral Unmixing
+# Unmixing
 
 ## Spectral Unmixing
 
