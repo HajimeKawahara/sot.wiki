@@ -1,5 +1,3 @@
-# Unmixing
-
 ## Spectral Unmixing
 
 Spectral unmixing (SU) is a traditional technique in remote sensing. The data consist of a time x band matrix, D = D(t_i, lambda_l). SU disentangles D = A X, where A = ( A_k(t_i) ) is a time-series of the surface components, X = X_k(lambda_l) is the spectrum of the components, and k is the index of each component. SU is basically a matrix factorization. For the reflected light of a directly-imaged exoplanet, the purity of the dominant component for each time is quite low. It makes the problem more difficult than the case of the traditional remote sensing. 
