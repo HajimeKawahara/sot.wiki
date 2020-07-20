@@ -1,9 +1,9 @@
 # Spin-Orbit Tomography
-Spin-Orbit Tomography solves a 2D planetary surface of a directly-imaged exoplanet from a 1D reflection light curve. 
+Spin-Orbit Tomography (SOT) solves a 2D planetary surface of a directly-imaged exoplanet from a 1D reflection light curve. 
 
-## Point Estimate (Minimization of the Cost Function)
+## Point Estimate 
 
-The cost function consists of the negative log-likelihood term + the regularization term,
+[The original SOT](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) used the nonnegativity and the maximum value of the albedo as the constraints of geography. Effectively, it works as a regulator. Another strategy is the minimization of the cost function. The cost function consists of the negative log-likelihood term + the regularization term,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_Q.PNG" width=250px>,
 
@@ -11,7 +11,7 @@ where d is the data vector (time-series of the reflection light), W is the geome
 
 ### L2 regularization 
 
-The R(m) term for the L2 (Tikhonov) regularization is given by
+The L2 (Tikhonov) regularization is often used for the SOT (e.g. [Kawahara and Fujii 2011](https://arxiv.org/abs/1106.0136)). The R(m) term for the L2 regularization is given by
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2.PNG" width=150px>
 
@@ -21,7 +21,8 @@ where lambda is the regularization parameter.
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2ana.PNG" width=250px>.
 
-where W = U Lambda V^T is the Singular Value Decomposition of W.
+where W = U Lambda V^T is the Singular Value Decomposition of W. 
+
 - [Scikit-learn Ridge](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html) can optimize the cost function with the L2 regularization (SOT-L2). An example is given in [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) (sotl2_sklearn_ridge.ipynb). 
 
 - Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is given in [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) (sotl2_pytorch.ipynb).
