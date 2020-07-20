@@ -5,10 +5,13 @@ Spectral unmixing (SU) is a traditional technique in remote sensing. The data co
 [Cowan+2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...700..915C/abstract) used a Principle Component Analysis (PCA) as the matrix factorization. Although PCA has a strong assumption between inferred spectra (i.e. orthogonality), it well works for disentanglement of the dominant components of Earth spectra,i.e. clouds: In general, PC1 captures the cloud distribution.  Nonnegative matrix factorization is another choice for matrix factorization ([Kawahara 2020](https://arxiv.org/abs/2004.03931)). 
 
 ## Rotational Unmixing
+Rotational Unmixing disentangles spectral components and a 1D averaged distribution using spin rotation ([Cowan and Strait (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...765L..17C/abstract)). It solves equation 
 
 D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
+
+for A and X. 
 
 ## Spin-Orbit Unmixing
 
