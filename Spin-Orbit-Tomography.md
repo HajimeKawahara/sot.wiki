@@ -1,4 +1,5 @@
 # Spin-Orbit Tomography
+Spin-Orbit Tomography solves a 2D planetary surface of a directly-imaged exoplanet from a 1D reflection light curve. 
 
 ## Point Estimate (Minimization of the Cost Function)
 
