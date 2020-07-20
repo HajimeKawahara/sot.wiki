@@ -12,6 +12,8 @@ The above figure shows the case of the obliquity = 90 degree (pole-on). The rota
 
 _Explanation based on Section 2 in [Kawahara 2016](https://arxiv.org/abs/1603.02898)_
 
+Note that this method was recently tested by using a global circulation model (GCM) for various obliquities ([Nakagawa+2020](https://arxiv.org/abs/2006.11437))
+
 ## Modulation factor
 
 We define the modulation factor as a function of the orbital phase (Theta). 
