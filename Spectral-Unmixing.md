@@ -15,6 +15,8 @@ for A and X.
 
 ## Spin-Orbit Unmixing
 
+The unification of spectral unmixing and spin-orbit tomography is called spin-orbit unmixing ([Kawahara 2020](https://arxiv.org/abs/2004.03931)).
+
 The Spectral Unmixing in pixel by pixel is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU4.PNG" width=300px>
@@ -23,7 +25,7 @@ Then, combining the SU with the SOT, we obtain the unified model,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU5.PNG" width=300px>.
 
-The cost function is give by
+The cost function is given by
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU1.PNG" width=300px>
 
@@ -34,9 +36,6 @@ The cost function is give by
 
 - L2 and Determinant-type VR
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU3.PNG" width=400px>
-
-# Packages
-
 
 # Packages
 
