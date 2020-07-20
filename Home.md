@@ -2,14 +2,11 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 # Methods
 
-- [Spin-Orbit Tomography (Mapping)](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) solves d = W m
+- [Spin-Orbit Tomography (Mapping)](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) infers geography of a directly-imaged planet from a 1D time-series of the reflected light. It solves the equation of d = W m, where d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position). 
 
-d: data vector (time), W: 2D geometric kernel (time x surface position), m: geography (surface position)
-
-- [Spectral Unmixing](https://github.com/HajimeKawahara/sot/wiki/Spectral-Unmixing) 
+- [Spectral Unmixing](https://github.com/HajimeKawahara/sot/wiki/Spectral-Unmixing) (SU) infers spectral components of the planet surface. An instantaneous spectrum from an exoplanet is a mixture of spectra from various surface types. 
 
 - [Frequency Modulation](https://github.com/HajimeKawahara/sot/wiki/Frequency-Modulation) method provides information on the spin parameters via the modulation factor of the instantaneous frequency.
-
 
 - [Analytic expression and packages for the reflected light curve]() are summarized.
 
