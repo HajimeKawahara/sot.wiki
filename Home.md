@@ -13,7 +13,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 # Datasets
 
 - TESS
-- EPOXI 
+- [EPOXI](https://github.com/HajimeKawahara/sot/wiki/EPOXI)
 - [DSCOVR](https://github.com/HajimeKawahara/sot/wiki/DSCOVR)
 
 
