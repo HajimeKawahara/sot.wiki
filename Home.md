@@ -14,7 +14,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 - TESS
 - EPOXI 
-- DSCOVR
+- [DSCOVR](https://github.com/HajimeKawahara/sot/wiki/DSCOVR)
 
 
 
