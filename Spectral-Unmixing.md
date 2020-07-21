@@ -11,7 +11,7 @@ D = bar{W} A X
 
 D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
 
-for A and X. FOr the rotational unmixing, see also [Fujii+2017](https://ui.adsabs.harvard.edu/abs/2017AJ....154..189F/abstract) and [Lustig-Yaeger+2019](https://arxiv.org/abs/1901.05011).
+for A and X. For the rotational unmixing, see also [Fujii+2017](https://ui.adsabs.harvard.edu/abs/2017AJ....154..189F/abstract) and [Lustig-Yaeger+2019](https://arxiv.org/abs/1901.05011).
 
 ## Spin-Orbit Unmixing
 
