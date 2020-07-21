@@ -5,13 +5,11 @@ Spectral unmixing (SU) is a traditional technique in remote sensing. The data co
 [Cowan+2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...700..915C/abstract) used a Principle Component Analysis (PCA) as the matrix factorization. Although PCA has a strong assumption between inferred spectra (i.e. orthogonality), it well works for disentanglement of the dominant components of Earth spectra,i.e. clouds: In general, PC1 captures the cloud distribution.  Nonnegative matrix factorization is another choice for matrix factorization ([Kawahara 2020](https://arxiv.org/abs/2004.03931)). 
 
 ## Rotational Unmixing
-Rotational Unmixing disentangles spectral components and a 1D averaged distribution using spin rotation ([Cowan and Strait (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...765L..17C/abstract)). It solves equation 
+Rotational Unmixing disentangles spectral components and a 1D averaged distribution using spin rotation ([Cowan and Strait (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...765L..17C/abstract)). It solves this equation for A and X, 
 
 D = bar{W} A X
 
-D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band)
-
-for A and X. For the rotational unmixing, see also [Fujii+2017](https://ui.adsabs.harvard.edu/abs/2017AJ....154..189F/abstract) and [Lustig-Yaeger+2019](https://arxiv.org/abs/1901.05011).
+D: data matrix (time x band), bar{W}: 1D geometric kernel (time x surface position), A: geography (surface position x component), X: spectral components (component x band). For the rotational unmixing, see also [Fujii+2017](https://ui.adsabs.harvard.edu/abs/2017AJ....154..189F/abstract) and [Lustig-Yaeger+2019](https://arxiv.org/abs/1901.05011).
 
 ## Spin-Orbit Unmixing
 
@@ -25,17 +23,21 @@ Then, combining the SU with the SOT, we obtain the unified model,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU5.PNG" width=300px>.
 
-The cost function is given by
+The cost function is expressed as 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU1.PNG" width=300px>
 
+where the first term corresponds to likelihood and the second one is the regularization term.
+
 ### Nonnegative Matrix Factorization + L2-Volume Regularization
 
-- The cost function of SOU-NMF
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU2.PNG" width=400px>
+- SOU-NMF uses the nonnegative condition for A and X as
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU2.PNG" width=380px>
 
-- L2 and Determinant-type VR
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU3.PNG" width=400px>
+- L2 for geography and a determinant-type volume regularization (VR) for spectra with the nonnegative condition work well. 
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU3.PNG" width=340px>
+
+The VR term is a practical method to achieve the simplex volume minimization for spectra, which is often used in the field of the remote sensing.
 
 # Packages
 
