@@ -8,7 +8,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 - [Frequency Modulation](https://github.com/HajimeKawahara/sot/wiki/Frequency-Modulation) method provides information on the spin parameters via the modulation factor of the instantaneous frequency.
 
-- [Analytic expression and packages for the reflected light curve]() are summarized.
+- [Analytic expression and packages for the reflected light curve](Frequency Modulation](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) are summarized.
 
 # Datasets
 
