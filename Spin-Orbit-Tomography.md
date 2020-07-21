@@ -66,3 +66,8 @@ The SOT can infer the spin parameters of a planet (obliquity and orbital phase a
 - [starry](https://github.com/rodluger/starry) Tools for mapping planets and stars by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182).
 
 - in [sot](https://github.com/HajimeKawahara/sot) packages, we provide sot/l2map for an analytic solution for L2 and sot/sotorch provides a pytorch version of L2.  
+
+## References
+Now gathering references. Temporarily, see Introduction in [this paper](https://arxiv.org/pdf/2004.03931.pdf).
+
+
