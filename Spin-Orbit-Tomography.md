@@ -69,7 +69,9 @@ A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs
 
 The approach by Kawahara and Masuda is a full Bayesian modeling of the dynamic map using Gaussian processes.
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=270px>
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
+
+See here for the details.
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
