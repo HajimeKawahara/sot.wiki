@@ -53,7 +53,7 @@ The approach by Kawahara and Masuda (2020) starts from the analytic expression o
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq1.png" width=350px>
 
-. Then, they obtain the analytic expression of the marginal likelihood 
+where Sigma_d and Sigma_m are the covariance matrices of the data and model. Then, they obtain the analytic expression of the marginal likelihood 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq2.png" width=300px>
 
@@ -66,6 +66,10 @@ where the parameters with dagger are a MCMC samples and N_s is the number of the
 ## Time-varying mapping
 
 A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. 
+
+The approach by Kawahara and Masuda is a full Bayesian modeling of the dynamic map using Gaussian processes.
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=270px>
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
