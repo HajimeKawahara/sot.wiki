@@ -83,7 +83,7 @@ The SOT can infer the spin parameters of a planet (obliquity and orbital phase a
 - [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect) Python suite for analysis of planet reflected light by [Joel Schwartz et al](https://arxiv.org/abs/1511.05152).
 - [starry](https://github.com/rodluger/starry) Tools for mapping planets and stars by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182).
 
-- in [sot](https://github.com/HajimeKawahara/sot) packages, we provide sot/l2map for an analytic solution for L2 and sot/sotorch provides a pytorch version of L2.  
+- in [sot](https://github.com/HajimeKawahara/sot) packages, [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) contains jupyter notebooks for L2 and Bayesian SOT, and [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap) provides the dynamic mapping (time-varying mapping). 
 
 ## References
 Now gathering references. Temporarily, see Introduction in [this paper](https://arxiv.org/pdf/2004.03931.pdf).
