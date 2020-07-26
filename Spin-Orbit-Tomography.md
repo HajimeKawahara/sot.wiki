@@ -71,7 +71,7 @@ The approach by Kawahara and Masuda is a full Bayesian modeling of the dynamic m
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
 
-See here for the details.
+The code is in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
