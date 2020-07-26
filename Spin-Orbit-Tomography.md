@@ -42,14 +42,26 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 ## Bayesian framework
 
-The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. 
-
-The posterior distribution is expressed as
+The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. In their model, the posterior distribution is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
 
-where g is the axial tilt parameters,  and theta_GP is the hyperparameters of the Gaussian process.
+where g is the spin parameters,  and theta_GP is the hyperparameters of the Gaussian process.
 They introduced the covariance of the model prior, which forces the smoothness of the map.
+
+The approach by Kawahara and Masuda (2020) starts from the analytic expression of the posterior for the Bayesian linear inverse problem as
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq1.png" width=350px>
+
+. Then, they obtain the analytic expression of the marginal likelihood 
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq2.png" width=300px>
+
+Based on Bayes' Theorum with this equation, one can sample the nonlinear parameters g (spin parameters) and theta (GP parameters) using a MCMC without directly sampling of the geography. Then, one can evaluate the posterior of the geography as
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq3.png" width=270px>
+
+where the parameters with dagger are a MCMC samples and N_s is the number of the sampling.
 
 ## Time-varying mapping
 
