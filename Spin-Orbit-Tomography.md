@@ -1,9 +1,17 @@
 # Spin-Orbit Tomography
 Spin-Orbit Tomography (SOT) solves a 2D planetary surface of a directly-imaged exoplanet from a 1D reflection light curve. 
 
+## Brief history
+
+Surface inhomogeneity of a directly-imaged exoplanet can be explored with photometric monitoring of the
+reflected light as proposed by [Ford et al. (2001)](https://www.nature.com/articles/35091009).  
+Diurnal variation, due to the rotation of the planet, provides the spin rotation period and a one-dimensional distribution of the surface (e.g. [Palle et al. 2008](https://iopscience.iop.org/article/10.1086/528677); [Cowan et al. 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/915); [Oakley & Cash 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/1428); [Fujii et al. 2010](https://iopscience.iop.org/article/10.1088/0004-637X/715/2/866)). A full two-dimensional inversion technique called
+“spin-orbit tomography” (analogous to computer tomography), hereafter SOT, was proposed by 
+[Kawahara & Fujii (2010)](https://iopscience.iop.org/article/10.1088/0004-637X/720/2/1333). They used [Bounded-Variable Least-Squares](https://en.wikipedia.org/wiki/Non-negative_least_squares) to regularize geography because the SOT is an ill-posed problem. So far, various regularization or extension of the SOT have been proposed as explained below with the links of publicly available packages.
+
 ## Point Estimate 
 
-[The original SOT](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) used the nonnegativity and the maximum value of the albedo as the constraints of geography. Effectively, it works as a regulator. Another strategy is the minimization of the cost function. The cost function consists of the negative log-likelihood term + the regularization term,
+[The original SOT](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) used the nonnegativity and the maximum value of the albedo as the constraints of geography. Effectively, it works as a regulator of geography. Another strategy is the minimization of the cost function. The cost function consists of the negative log-likelihood term + the regularization term,
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_Q.PNG" width=250px>,
 
@@ -11,7 +19,7 @@ where d is the data vector (time-series of the reflection light), W is the geome
 
 ### L2 regularization 
 
-The L2 (Tikhonov) regularization is often used for the SOT (e.g. [Kawahara and Fujii 2011](https://arxiv.org/abs/1106.0136)). The R(m) term for the L2 regularization is given by
+The L2 (Tikhonov) regularization is often used for the SOT (e.g. [Kawahara and Fujii 2011](https://iopscience.iop.org/article/10.1088/2041-8205/739/2/L62), [Fujii and Kawahara 2012](https://iopscience.iop.org/article/10.1088/0004-637X/755/2/101),[Fan et al. 2018](https://iopscience.iop.org/article/10.3847/2041-8213/ab3a49)). The R(m) term for the L2 regularization is given by
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/01_L2.PNG" width=150px>
 
