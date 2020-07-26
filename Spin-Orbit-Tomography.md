@@ -4,10 +4,7 @@ Spin-Orbit Tomography (SOT) solves a 2D planetary surface of a directly-imaged e
 ## Brief history
 
 Surface inhomogeneity of a directly-imaged exoplanet can be explored with photometric monitoring of the
-reflected light as proposed by [Ford et al. (2001)](https://www.nature.com/articles/35091009).  
-Diurnal variation, due to the rotation of the planet, provides the spin rotation period and a one-dimensional distribution of the surface (e.g. [Palle et al. 2008](https://iopscience.iop.org/article/10.1086/528677); [Cowan et al. 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/915); [Oakley & Cash 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/1428); [Fujii et al. 2010](https://iopscience.iop.org/article/10.1088/0004-637X/715/2/866)). A full two-dimensional inversion technique called
-“spin-orbit tomography” (analogous to computer tomography), hereafter SOT, was proposed by 
-[Kawahara & Fujii (2010)](https://iopscience.iop.org/article/10.1088/0004-637X/720/2/1333). They used [Bounded-Variable Least-Squares](https://en.wikipedia.org/wiki/Non-negative_least_squares) to regularize geography because the SOT is an ill-posed problem. So far, various regularization or extension of the SOT have been proposed as explained below with the links of publicly available packages.
+reflected light as proposed by [Ford et al. (2001)](https://www.nature.com/articles/35091009). Diurnal variation, due to the rotation of the planet, provides the spin rotation period and a one-dimensional distribution of the surface (e.g. [Palle et al. 2008](https://iopscience.iop.org/article/10.1086/528677); [Cowan et al. 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/915); [Oakley & Cash 2009](https://iopscience.iop.org/article/10.1088/0004-637X/700/2/1428); [Fujii et al. 2010](https://iopscience.iop.org/article/10.1088/0004-637X/715/2/866)). A full two-dimensional inversion technique called “spin-orbit tomography” (analogous to computer tomography), hereafter SOT, was proposed by [Kawahara & Fujii (2010)](https://iopscience.iop.org/article/10.1088/0004-637X/720/2/1333). They used [Bounded-Variable Least-Squares](https://en.wikipedia.org/wiki/Non-negative_least_squares) to regularize geography because the SOT is an ill-posed problem. So far, various regularization or extension of the SOT have been proposed as explained below with the links of publicly available packages.
 
 ## Point Estimate 
 
@@ -50,12 +47,11 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 ## Bayesian framework
 
-The Bayesian framework was proposed by [Ben Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python. In their model, the posterior distribution is expressed as
+The Bayesian framework was proposed by [Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python.  Using a Gaussian process, they modeled the covariance of the model prior, which forces the smoothness of the map. In their model, the posterior distribution is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
 
-where g is the spin parameters,  and theta_GP is the hyperparameters of the Gaussian process.
-They introduced the covariance of the model prior, which forces the smoothness of the map.
+where g is the spin parameters, and theta_GP is the hyperparameters of the Gaussian process. The approach by Farr et al. enables us to use a Markov-Chain Monte Carlo (MCMC) to estimate the uncertainty of the nonlinear parameters (e.g. axial tilt, spatial correlation of the geography ) as well as geography. 
 
 The approach by Kawahara and Masuda (2020) starts from the analytic expression of the posterior for the Bayesian linear inverse problem as
 
@@ -65,21 +61,21 @@ where Sigma_d and Sigma_m are the covariance matrices of the data and model. The
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq2.png" width=300px>
 
-Based on Bayes' Theorum with this equation, one can sample the nonlinear parameters g (spin parameters) and theta (GP parameters) using a MCMC without directly sampling of the geography. Then, one can evaluate the posterior of the geography as
+Based on Bayes' Theorum with this equation, one can sample the nonlinear parameters g (spin parameters) and theta (GP parameters) using an MCMC without directly sampling of the geography. Then, one can evaluate the posterior of geography as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq3.png" width=270px>
 
-where the parameters with dagger are a MCMC samples and N_s is the number of the sampling.
+where the parameters with a dagger are MCMC samples and N_s is the number of the sampling.
 
 ## Time-varying mapping
 
 A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. 
 
-The approach by Kawahara and Masuda is a full Bayesian modeling of the dynamic map using Gaussian processes.
+The approach by Kawahara and Masuda is fully Bayesian modeling of the dynamic map using Gaussian processes.
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
 
-The code is in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
+The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
