@@ -1,1 +1,2 @@
-[Cowan+2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...700..915C/abstract)
+The multi-band light curve by [EPOXI](https://en.wikipedia.org/wiki/EPOXI) is a traditional dataset of ``Earth as an exoplanet'', as used by
+[Cowan+2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...700..915C/abstract). 
