@@ -48,7 +48,7 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 - BVLS by [Kawahara and Fujii (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) 
 - Occamian approach by [Berdyugina and Kuhn (2019)](https://iopscience.iop.org/article/10.3847/1538-3881/ab2df3)
-- Maximum likelihood with a constraint on the power spectrum, a constraint on albedo to 0-1, optimized by AdamOptimizer in TensorFlow ([Luger et al. (2019)](https://arxiv.org/abs/1903.12182)). [Starry](https://github.com/rodluger/starry) was used. 
+- Maximum likelihood with a constraint on the power spectrum, a constraint on albedo to 0-1, optimized by AdamOptimizer in TensorFlow ([Luger et al. (2019)](https://arxiv.org/abs/1903.12182)). The code is available at [earthshine](https://github.com/rodluger/earthshine) and [Starry](https://github.com/rodluger/starry). 
 
 ## Bayesian framework
 
@@ -74,7 +74,7 @@ where the parameters with a dagger are MCMC samples and N_s is the number of the
 
 ## Time-varying mapping
 
-A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. 
+A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. Their approach is to use time-varying coefficients of spherical harmonics modeled by an orthogonal polynomial basis. 
 
 The approach by Kawahara and Masuda is fully Bayesian modeling of the dynamic map using Gaussian processes.
 
@@ -91,6 +91,7 @@ The SOT can infer the spin parameters of a planet (obliquity and orbital phase a
 - [Spare](https://github.com/2ndmk2/Spare) L1+TSV regularization by [Masataka Aizawa et al.(2020)](https://arxiv.org/abs/2004.03941).
 - [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect) Python suite for analysis of planet reflected light by [Joel Schwartz et al](https://arxiv.org/abs/1511.05152).
 - [starry](https://github.com/rodluger/starry) Tools for mapping planets and stars by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182).
+- [earthshine](https://github.com/rodluger/earthshine) Mapping Earth using TESS data by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182)
 
 - in [sot](https://github.com/HajimeKawahara/sot) packages, [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) contains jupyter notebooks for L2 and Bayesian SOT, and [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap) provides the dynamic mapping (time-varying mapping). 
 
