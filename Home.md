@@ -10,7 +10,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 # Misc
 
-- [Information on datasets](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) of ``Earth as an exoplanet''.
+- [Information on datasets](https://github.com/HajimeKawahara/sot/wiki/Dataset) of ``Earth as an exoplanet''.
 
 - [Analytic expression and packages for the reflected light curve](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) are summarized.
 
