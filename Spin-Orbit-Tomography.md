@@ -74,13 +74,13 @@ where the parameters with a dagger are MCMC samples and N_s is the number of the
 
 ## Time-varying mapping
 
-A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. Their approach is to use time-varying coefficients of spherical harmonics modeled by an orthogonal polynomial basis. 
+A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. Their approach is to use time-varying coefficients of spherical harmonics modeled by an orthogonal polynomial basis. Their code is given in [earthshine](https://github.com/rodluger/earthshine).
 
-The approach by Kawahara and Masuda is fully Bayesian modeling of the dynamic map using Gaussian processes.
+The approach by [Kawahara and Masuda]() is fully Bayesian modeling of the dynamic map using Gaussian processes both for spatial and temporal directions, as schematically shown by this figure. 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
 
-The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
+The dynamic map has a huge number of free parameters, therefore, some mathematical tricks including an isomorphic transformation, a matrix transformation (i.e. Woodbury matrix identity) are used to reduce computational complexity and to save the RAM. The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
 
 ## How the obliquity is inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
