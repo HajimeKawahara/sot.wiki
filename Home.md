@@ -8,13 +8,14 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 - [Frequency Modulation](https://github.com/HajimeKawahara/sot/wiki/Frequency-Modulation) method provides information on the spin parameters via the modulation factor of the instantaneous frequency.
 
+#
+
+- [Information on datasets](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) of ``Earth as an exoplanet''.
+
 - [Analytic expression and packages for the reflected light curve](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) are summarized.
 
-# Datasets
 
-- [TESS](https://github.com/HajimeKawahara/sot/wiki/TESS)
-- [EPOXI](https://github.com/HajimeKawahara/sot/wiki/EPOXI)
-- [DSCOVR](https://github.com/HajimeKawahara/sot/wiki/DSCOVR)
+
 
 
 
