@@ -1,6 +1,6 @@
 # Integrated Reflected Light Curve from an Exoplanet
 
-## Pixel-based Description
+## Pixel-based Expression
 
 ## Spherical Harmonics
 
