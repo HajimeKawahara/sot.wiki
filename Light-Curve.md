@@ -50,4 +50,6 @@ The discretization of the above equations yields the linear inverse problem of t
 
 ## Spherical Harmonics
 
+...Under construction
+
 [Haggard and Cowan (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.478..371H/abstract)
