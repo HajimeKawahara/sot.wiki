@@ -13,26 +13,26 @@ where L_up is the upward [radiance](https://en.wikipedia.org/wiki/Radiance), and
 a solid angle dOmega = dA_tel/d2 contributes to the flux. Therefore, the flux from a facet dA on a plane to the telescope
 area dA_tel can be written as
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq2.PNG" width=300px>,
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq2.PNG" width=350px>,
 
 We obtain the total flux from a planet as
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq3.PNG" width=250px>,
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq3.PNG" width=300px>,
 
 The [bidirectional reflectance distribution function](https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function) (BRDF) of the surface element s is defined by the ratio of the outward radiance to the inward [irradiance](https://en.wikipedia.org/wiki/Irradiance)
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq4.PNG" width=250px>,
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq4.PNG" width=300px>,
 
-where vartheta_0 and varphi_0 are the solar zenith angle and azimuth angle, respectively, and varpsi_1 is the azimuth angle to an observer. For most surface types, the BRDF almost solely depends on a relative azimuth angle varpsi = varpsi_1 − varpsi_0
+where vartheta_0 and varphi_0 are the solar zenith angle and azimuth angle, respectively, and varphi_1 is the azimuth angle to an observer. For most surface types, one can assume that the BRDF solely depends on a relative azimuth angle varphi = varphi_1 − varphi_0
 instead of each azimuth angle as
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq5.PNG" width=250px>,
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq5.PNG" width=300px>,
 
-The stellar irradiance is expressed as
+Then, the stellar [irradiance](https://en.wikipedia.org/wiki/Irradiance) is expressed as
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq6.PNG" width=250px>,
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq6.PNG" width=300px>,
 
-where a is the star-planet distance, and L_starand f_star are the stellar luminosity and flux, respectively. The flux from a
+where a is the star-planet distance, and L_star and f_star are the stellar luminosity and flux, respectively. The flux from a
 planet is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq7.PNG" width=350px>,
@@ -46,7 +46,7 @@ where W_g(t, theta, phi) is the geometric kernel for the Lambert approximation
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aeq9.PNG" width=350px>,
 
-The discretization of the above equations yields the linear inverse problem of the SOT. 
+the subscript **g** specifies the spin parameters. The discretization of the above equations yields the linear inverse problem of the SOT. 
 
 ## Spherical Harmonics
 
