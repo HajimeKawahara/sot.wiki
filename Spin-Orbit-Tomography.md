@@ -58,7 +58,7 @@ The Bayesian framework was proposed by [Farr et al (2018)](https://arxiv.org/abs
 
 where g is the spin parameters, and theta_GP is the hyperparameters of the Gaussian process. The approach by Farr et al. enables us to use a Markov-Chain Monte Carlo (MCMC) to estimate the uncertainty of the nonlinear parameters (e.g. axial tilt, spatial correlation of the geography ) as well as geography. 
 
-The approach by Kawahara and Masuda (2020) starts from the analytic expression of the posterior for the Bayesian linear inverse problem as
+The approach by [Kawahara and Masuda (2020)](https://arxiv.org/abs/2007.13096) starts from the analytic expression of the posterior for the Bayesian linear inverse problem as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/eq1.png" width=350px>
 
@@ -76,7 +76,7 @@ where the parameters with a dagger are MCMC samples and N_s is the number of the
 
 A time-varying mapping was tested by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182) using a single band light curve of Earth by TESS. Their approach is to use time-varying coefficients of spherical harmonics modeled by an orthogonal polynomial basis. Their code is given in [earthshine](https://github.com/rodluger/earthshine).
 
-The approach by [Kawahara and Masuda]() is fully Bayesian modeling of the dynamic map using Gaussian processes both for spatial and temporal directions, as schematically shown by this figure. 
+The approach by [Kawahara and Masuda (2020)](https://arxiv.org/abs/2007.13096) is fully Bayesian modeling of the dynamic map using Gaussian processes both for spatial and temporal directions, as schematically shown by this figure. 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
 
