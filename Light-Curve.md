@@ -54,6 +54,16 @@ the subscript **g** specifies the spin parameters. The discretization of the abo
 
 [Haggard and Cowan (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.478..371H/abstract)
 
+## Tips
+
+### Pixelization
+[HEALPix](https://ui.adsabs.harvard.edu/abs/2005ApJ...622..759G/abstract) is one of the standard pixelizations of a sphere. 
+
+### Earth Albedo Spectral Library
+
+- [ECOSTRESS spectral library](https://speclib.jpl.nasa.gov/) 
+
+
 ## Packages 
 - [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect) Python suite for analysis of planet reflected light by [Joel Schwartz et al](https://arxiv.org/abs/1511.05152).
 
