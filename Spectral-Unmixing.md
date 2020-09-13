@@ -27,17 +27,19 @@ The cost function is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU1.PNG" width=300px>
 
-where the first term corresponds to likelihood and the second one is the regularization term.
+where the first term corresponds to likelihood and the second one is the regularization term. The norm with ``F'' is [the Frobenius norm](https://en.wikipedia.org/wiki/Matrix_norm#Frobenius_norm).
 
 ### Nonnegative Matrix Factorization + L2-Volume Regularization
 
 - SOU-NMF uses the nonnegative condition for A and X as
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU2.PNG" width=380px>
 
+This is an extension of [nonnegative matrix factorization (NMF)](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization) to a weighted version (W). 
+
 - L2 for geography and a determinant-type volume regularization (VR) for spectra with the nonnegative condition work well. 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/02_SOU3.PNG" width=340px>
 
-The VR term is a practical method to achieve the simplex volume minimization for spectra, which is often used in the field of the remote sensing.
+The VR term is a practical method to achieve the simplex volume minimization for spectra, which is often used in the field of the remote sensing. The concept of the volume minimization was proposed by [Craig (1994)](https://ui.adsabs.harvard.edu/abs/1994ITGRS..32..542C/abstract) in the remote sensing field.
 
 # Packages
 
