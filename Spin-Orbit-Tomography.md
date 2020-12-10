@@ -44,6 +44,10 @@ where
 
 if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
+### Learned denoiser using deep neural net (DNN)
+
+Recently, [Asensio Ramos and Palle (2020)](https://arxiv.org/abs/2012.04460) proposed a DNN-based approach for the regularization. Their approach (or the Plug-and-Play prior; PnP prior) replaces one of the two steps in the proximal mapping to a DNN-based denoiser. They trained the DNN using sets of the mock planet surface, which were randomly generated. They showed that their approach well retrieved a cloudless (i.e. static) geography and also was able to estimate the mean and variability of clouds for cloudy time-varying geography.
+
 ### Other point estimates 
 
 - BVLS by [Kawahara and Fujii (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) 
