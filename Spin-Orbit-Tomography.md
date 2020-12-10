@@ -32,6 +32,10 @@ where W = U Lambda V^T is the Singular Value Decomposition of W.
 
 - Automatic differentiation and optimizers in [Pytorch](https://pytorch.org/) can also optimize SOT-L2. An example is given in [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) (sotl2_pytorch.ipynb).
 
+### Gaussian process
+
+Gaussian process (GP) can also be used as a regularization. The GP-based regularization was developed for a Bayesian SOT rather than a point estimate. So, see the next section "Bayesian framework" for the details. 
+
 ### L1+Total Squared Variation (L1+TSV)
 
 L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term of L1+TSV is 
@@ -56,6 +60,7 @@ Recently, [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) pr
 
 ## Bayesian framework
 
+### Gaussian Process
 The Bayesian framework was proposed by [Farr et al (2018)](https://arxiv.org/abs/1802.06805), Their code [exocartographer](https://github.com/bfarr/exocartographer), is written in Python.  Using a Gaussian process, they modeled the covariance of the model prior, which forces the smoothness of the map. In their model, the posterior distribution is expressed as
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_bayes.png" width=350px>
