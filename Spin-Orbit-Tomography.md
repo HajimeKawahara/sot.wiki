@@ -38,7 +38,7 @@ Gaussian process (GP) can also be used as a regularization. The GP-based regular
 
 ### L1+Total Squared Variation (L1+TSV)
 
-L1+TSV was tested by [Masataka Aizawa et al. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term of L1+TSV is 
+L1+TSV was tested by [Aizawa, Kawahara, and Fan. (2020)](https://arxiv.org/abs/2004.03941). Their code, [Spare](https://github.com/2ndmk2/Spare), is written in Python. The regularization term of L1+TSV is 
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/00_tsv1.png" width=250px>
 
