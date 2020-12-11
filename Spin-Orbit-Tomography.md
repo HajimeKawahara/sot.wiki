@@ -56,7 +56,7 @@ Recently, [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) pr
 
 and
 
-<img src="https://render.githubusercontent.com/render/math?math={\bf m}^{(k)} = F({\bf r}^{k})">
+<img src="https://render.githubusercontent.com/render/math?math={\bf m}^{(k)} = F({\bf r}^{(k)})">
 
 where
 <img src="https://render.githubusercontent.com/render/math?math=F({\bf r}^{(k)})">
