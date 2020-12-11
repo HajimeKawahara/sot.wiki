@@ -52,7 +52,7 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 Recently, [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) proposed a DNN-based approach for the regularization. Their approach (or the Plug-and-Play prior; PnP prior) replaces one of the two steps in the proximal mapping to a DNN-based denoiser. 
 
-<img src="https://render.githubusercontent.com/render/math?math={\bf r}^{(k)} = {\bf m}^{(k-1)} - \rho \frac{\partial}{\partial {\bf m}^{(k-1)}} |W {\bf m}^{(k-1)} - {\bf d}|^2 ">
+<img src="https://render.githubusercontent.com/render/math?math={\bf r}^{(k)} = {\bf m}^{(k-1)} - \rho \frac{\partial}{\partial {\bf m}^{(k-1)}} ||W {\bf m}^{(k-1)} - {\bf d}||^2 ">
 
 and
 
