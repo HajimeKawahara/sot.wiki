@@ -60,7 +60,7 @@ and
 
 where
 <img src="https://render.githubusercontent.com/render/math?math=F({\bf r}^{(k)})">
-is the learned denoiser. They trained the DNN using sets of the mock planet surface, which were randomly generated. They showed that their approach well retrieved a cloudless (i.e. static) geography and also was able to estimate the mean and variability of clouds for cloudy time-varying geography.
+is the learned denoiser. They trained the DNN using sets of the mock planet surface, which were randomly generated. They showed that their approach well retrieved a cloudless (i.e. static) geography and also was able to estimate the mean and variability of clouds for cloudy time-varying geography. Their code [neural_exocartography](https://github.com/aasensio/neural_exocartography) is python-based and uses pytorch. 
 
 ### Other Point Estimates 
 
@@ -111,6 +111,7 @@ The SOT can infer the spin parameters of a planet (obliquity and orbital phase a
 - [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect) Python suite for analysis of planet reflected light by [Joel Schwartz et al](https://arxiv.org/abs/1511.05152).
 - [starry](https://github.com/rodluger/starry) Tools for mapping planets and stars by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182).
 - [earthshine](https://github.com/rodluger/earthshine) Mapping Earth using TESS data by [Rodrigo Luger et al](https://arxiv.org/abs/1903.12182)
+- [neural_exocartography](https://github.com/aasensio/neural_exocartography) DNN-based denoiser (PnP) for regularization by [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) 
 
 - in [sot](https://github.com/HajimeKawahara/sot) packages, [sot/tutorial](https://github.com/HajimeKawahara/sot/tree/master/tutorial) contains jupyter notebooks for L2 and Bayesian SOT, and [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap) provides the dynamic mapping (time-varying mapping). 
 
