@@ -50,7 +50,17 @@ if the i and j-th pixels are adjacent Aij = 1, otherwise 0.
 
 ### Learned Denoiser using a Deep Neural Net (DNN)
 
-Recently, [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) proposed a DNN-based approach for the regularization. Their approach (or the Plug-and-Play prior; PnP prior) replaces one of the two steps in the proximal mapping to a DNN-based denoiser. They trained the DNN using sets of the mock planet surface, which were randomly generated. They showed that their approach well retrieved a cloudless (i.e. static) geography and also was able to estimate the mean and variability of clouds for cloudy time-varying geography.
+Recently, [Asensio Ramos and Pallé (2020)](https://arxiv.org/abs/2012.04460) proposed a DNN-based approach for the regularization. Their approach (or the Plug-and-Play prior; PnP prior) replaces one of the two steps in the proximal mapping to a DNN-based denoiser. 
+
+<img src="https://render.githubusercontent.com/render/math?math={\bf r}^{(k)} = {\bf m}^{(k-1)} - \rho \frac{\partial}{\partial {\bf m}^{(k-1)}} |W {\bf m}^{(k-1)} - {\bf d}|^2 ">
+
+and
+
+<img src="https://render.githubusercontent.com/render/math?math={\bf m}^{(k)} = F({\bf r}^{k})">
+
+where
+<img src="https://render.githubusercontent.com/render/math?math=F({\bf r}^{(k)})">
+is the learned denoiser. They trained the DNN using sets of the mock planet surface, which were randomly generated. They showed that their approach well retrieved a cloudless (i.e. static) geography and also was able to estimate the mean and variability of clouds for cloudy time-varying geography.
 
 ### Other Point Estimates 
 
@@ -106,5 +116,6 @@ The SOT can infer the spin parameters of a planet (obliquity and orbital phase a
 
 ## References
 Now gathering references. Temporarily, see Introduction in [this paper](https://arxiv.org/pdf/2004.03931.pdf).
+
 
 
