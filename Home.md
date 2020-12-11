@@ -2,15 +2,9 @@ In the near future, direct imaging missions will search for Earth-like planets a
 
 ## Methods
 
-- [Spin-Orbit Tomography (Mapping)](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) infers geography of a directly-imaged planet from a 1D time-series of the reflected light. It solves the equation of 
-<img src="https://render.githubusercontent.com/render/math?math={\bf d} = W {\bf m}">
-, where 
-<img src="https://render.githubusercontent.com/render/math?math={\bf d}">
-: data vector (time), 
-<img src="https://render.githubusercontent.com/render/math?math=W">
-: 2D geometric kernel (time x surface position), 
-<img src="https://render.githubusercontent.com/render/math?math={\bf m}">
-: geography (surface position). The extension to time-varying geography is also the linear inverse problem ignoring the spin parameters etc. But, it requires some mathematical tricks to solve it.  
+- [Spin-Orbit Tomography (Mapping)](https://github.com/HajimeKawahara/sot/wiki/Spin-Orbit-Tomography) infers geography of a directly-imaged planet from a 1D time-series of the reflected light. It solves the equation of <img src="https://render.githubusercontent.com/render/math?math={\bf d} = W {\bf m}">
+, where <img src="https://render.githubusercontent.com/render/math?math={\bf d}">: data vector (time), <img src="https://render.githubusercontent.com/render/math?math=W">: 2D geometric kernel (time x surface position), 
+<img src="https://render.githubusercontent.com/render/math?math={\bf m}">: geography (surface position). The extension to time-varying geography is also the linear inverse problem ignoring the spin parameters etc. But, it requires some mathematical tricks to solve it.  
 
 - [Spectral Unmixing](https://github.com/HajimeKawahara/sot/wiki/Spectral-Unmixing) (SU) infers spectral components of the planet surface. An instantaneous spectrum from an exoplanet is a mixture of spectra from various surface types. SU disentangles these independent components from the multiband light curve, in some algorithms, with a simultaneous solution of geography.  
 
