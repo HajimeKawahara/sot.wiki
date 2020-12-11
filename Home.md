@@ -15,7 +15,7 @@ In the near future, direct imaging missions will search for Earth-like planets a
 - [Analytic expression and packages for the reflected light curve](https://github.com/HajimeKawahara/sot/wiki/Light-Curve) are summarized.
 
 
-
+<img src="https://render.githubusercontent.com/render/math?math=(\sqrt{2})>
 
 
 
