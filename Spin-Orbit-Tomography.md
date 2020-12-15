@@ -99,7 +99,11 @@ The approach by [Kawahara and Masuda (2020)](https://arxiv.org/abs/2007.13096) i
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/aaa_scheme_dymap.png" width=400px>
 
-The dynamic map has a huge number of free parameters, therefore, some mathematical tricks including an isomorphic transformation, a matrix transformation (i.e. Woodbury matrix identity) are used to reduce computational complexity and to save the RAM. The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
+The dynamic map has a huge number of free parameters, therefore, some mathematical tricks including an isomorphic transformation, a matrix transformation (i.e. Woodbury matrix identity) are used to reduce computational complexity and to save the RAM. 
+
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/iso.png" width=300px>
+
+The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
 
 ## How Is the Obliquity Inferred?
 The SOT can infer the spin parameters of a planet (obliquity and orbital phase at equinox) by minimizing the cost function or maximizing a posterior. The mechanism of how the spin parameters are inferred was extensively investigated by [Joel Schwartz et al. (2015)](https://arxiv.org/abs/1511.05152). Their code for this purpose is [ReflectDirect](https://github.com/joelcolinschwartz/ReflectDirect). 
