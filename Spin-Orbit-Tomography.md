@@ -101,7 +101,7 @@ The approach by [Kawahara and Masuda (2020)](https://arxiv.org/abs/2007.13096) i
 
 The dynamic map has a huge number of free parameters, therefore, some mathematical tricks including an isomorphic transformation, a matrix transformation (i.e. Woodbury matrix identity) are used to reduce computational complexity and to save the RAM. 
 
-<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/iso.png" width=300px>
+<img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/iso.png" width=600px>
 
 The code is available in [sot/dymap](https://github.com/HajimeKawahara/sot/tree/master/dymap).
 
