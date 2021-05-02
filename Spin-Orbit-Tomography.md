@@ -66,7 +66,7 @@ is the learned denoiser. They trained the DNN using sets of the mock planet surf
 
 ### Other Point Estimates 
 
-- BVLS by [Kawahara and Fujii (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) 
+- [BVLS](https://en.wikipedia.org/wiki/Non-negative_least_squares)  by [Kawahara and Fujii (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1333K/abstract) 
 - Occamian approach by [Berdyugina and Kuhn (2019)](https://iopscience.iop.org/article/10.3847/1538-3881/ab2df3)
 - Maximum likelihood with a constraint on the power spectrum, a constraint on albedo to 0-1, optimized by AdamOptimizer in TensorFlow ([Luger et al. (2019)](https://arxiv.org/abs/1903.12182)). The code is available at [earthshine](https://github.com/rodluger/earthshine) and [Starry](https://github.com/rodluger/starry). 
 
