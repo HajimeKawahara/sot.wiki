@@ -1,4 +1,4 @@
-# Integrated Reflected Light Curve from an Exoplanet
+How to compute disk-integrated reflected light curve from exoplanets?
 
 ## Pixel-based Expression
 _This subsection is based on Appendix A of [this paper](https://arxiv.org/pdf/2004.03931.pdf)_
