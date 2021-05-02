@@ -50,8 +50,6 @@ the subscript **g** specifies the spin parameters. The discretization of the abo
 
 ## Spherical Harmonics
 
-...Under construction
-
 See 
 [Haggard and Cowan (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.478..371H/abstract)
 and 
