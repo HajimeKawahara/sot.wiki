@@ -52,7 +52,13 @@ the subscript **g** specifies the spin parameters. The discretization of the abo
 
 ...Under construction
 
+See 
+
 [Haggard and Cowan (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.478..371H/abstract)
+
+and 
+
+[Luger et al. (2021)](https://arxiv.org/abs/2103.06275)
 
 ## Tips
 
