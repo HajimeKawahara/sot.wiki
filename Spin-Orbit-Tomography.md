@@ -1,4 +1,4 @@
-# Spin-Orbit Tomography
+
 Spin-Orbit Tomography (SOT) solves a 2D planetary surface of a directly-imaged exoplanet from a 1D reflection light curve. 
 
 ## Brief History
