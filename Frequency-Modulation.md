@@ -1,5 +1,3 @@
-# Frequency modulation
-
 ## Why is the frequency of the photometric variation modulated?
 
 <img src="https://github.com/HajimeKawahara/sot/blob/master/data/fig/04_freq.png" width=600px>
